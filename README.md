@@ -12,7 +12,7 @@ Product designer by profession. After hours I build the tools I wish existed, pr
 
 💡 **[MoonsideBar](https://github.com/MateuszKruhlik/moonside-lamp)** — native macOS menu-bar app that turns a desk lamp into a physical status light for AI coding agents. SwiftUI + CoreBluetooth, reverse-engineered BLE protocol.
 
-🧠 **[Keepmark]([https://github.com/MateuszKruhlik/keepmark])** — One plain-Markdown decision card per project: exact choice, reason, what you ruled out and what is still open — for any AI chat, Codex or Claude Code.
+🧠 **[Keepmark](https://github.com/MateuszKruhlik/keepmark)** — One plain-Markdown decision card per project: exact choice, reason, what you ruled out and what is still open — for any AI chat, Codex or Claude Code.
 
 🔊 **[Rabi Sound](https://github.com/MateuszKruhlik/rabi-sound)** — local-first browser generator for clean, royalty-free UI sound effects. Compose tone + noise layers, export production-ready WAV files and sound packs. Free & open source, built on Cuelume.
 
